@@ -4,9 +4,12 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder, StandardScaler
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.metrics import accuracy_score
+import os
+
+
 
 # Load dataset
-df = pd.read_csv("iris.csv")
+df = pd.read_csv("Iris.csv")
 
 # Drop ID column
 df.drop("Id", axis=1, inplace=True)
